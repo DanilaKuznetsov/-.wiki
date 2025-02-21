@@ -4,7 +4,7 @@
 ### [Участники](https://github.com/DanilaKuznetsov/-/wiki/Team)
 
 ***
-### Документация
+### [Документация](https://github.com/DanilaKuznetsov/-/wiki/Documents)
 
 ***
 ### Ход работы
