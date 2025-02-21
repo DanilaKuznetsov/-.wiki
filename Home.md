@@ -7,4 +7,4 @@
 ### [Документация](https://github.com/DanilaKuznetsov/-/wiki/Documents)
 
 ***
-### Ход работы
+### [Ход работы](https://github.com/DanilaKuznetsov/-/wiki/Work)
