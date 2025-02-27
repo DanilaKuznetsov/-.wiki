@@ -1,1 +1,0 @@
-[Спецификация требований](https://github.com/DanilaKuznetsov/-/blob/docs/Спецификация%20требований%20WeatherPro.docx)
